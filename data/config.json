@@ -38,23 +38,23 @@
     },
     {
       "id": "art-02",
-      "title": "Red Feather Seaweed ",
+      "title": "Red Feather Seaweed",
       "image": "assets/gallery/gallery_img_02.jpg",
       "alt": "Pressed red feather seaweed artwork",
       "science": "Pterosiphonia",
       "location": "Davenport Beach - Davenport, CA",
       "size": "11 inch x 14 inch",
-      "description": "This delicate red seaweed has intricate, featherlike branches in shades of burgundy, crimson, and deep purple. Its fine structure creates a beautiful, lace-like appearance. Red algae of this type grow attached to rocks and other marine surfaces along the California coast.\n"
+      "description": "This delicate red seaweed has intricate, featherlike branches in shades of burgundy, crimson, and deep purple. Its fine structure creates a beautiful, lace-like appearance. Red algae of this type grow attached to rocks and other marine surfaces along the California coast."
     },
     {
       "id": "art-03",
       "title": "Feather Boa Kelp",
       "image": "assets/gallery/gallery_img_03.jpg",
       "alt": "Pressed feather boa kelp artwork",
-      "science": "Egregia Menziesii",
-      "location": "Michel’s Cove - Santa Cruz, CA",
+      "science": "Egregia menziesii",
+      "location": "Mitchell’s Cove - Santa Cruz, CA",
       "size": "11 inch x 14 inch",
-      "description": "Feather Boa Kelp is a beautiful brown seaweed native to the Pacific Coast, including Santa Cruz, California. Named for its resemblance to a long, feathery boa, this kelp features slender, ribbon-like fronds adorned with delicate leaflets and small air bladders. Its colors range from golden olive to deep brown. Growing along rocky shorelines, Feather Boa sways gracefully with the ocean currents, providing shelter and habitat for a variety of marine creatures.\n"
+      "description": "Feather Boa Kelp is a beautiful brown seaweed native to the Pacific Coast, including Santa Cruz, California. Named for its resemblance to a long, feathery boa, this kelp features slender, ribbon-like fronds adorned with delicate leaflets and small air bladders. Its colors range from golden olive to deep brown. Growing along rocky shorelines, Feather Boa sways gracefully with the ocean currents, providing shelter and habitat for a variety of marine creatures."
     },
     {
       "id": "art-04",
@@ -62,7 +62,7 @@
       "image": "assets/gallery/gallery_img_04.jpg",
       "alt": "Pressed Turkish Towel seaweed art",
       "science": "Chondracanthus exasperatus",
-      "location": "Mitchelle Cove - Santa Cruz, CA",
+      "location": "Mitchell’s Cove - Santa Cruz, CA",
       "size": "11 inch x 14 inch",
       "description": "Turkish Towel is a red seaweed commonly found along the rocky shores of Santa Cruz, California. Its broad, flattened blades range from deep burgundy to reddish-purple and often have a textured surface. This beautiful marine alga grows attached to rocks in the intertidal and shallow subtidal zones, providing habitat for small marine organisms."
     }
